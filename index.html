@@ -4,8 +4,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>HenWorks — We Build What Matters.</title>
-  <meta name="description" content="HenWorks - 以極致的工藝打造卓越的數位產品與解決方案。DSH Android, Hermes Agent, Opclaw, TextLen, vibe coding wand, TVMate and more.">
-  <meta name="keywords" content="HenWorks, DSH Android, DeepSeek Harness, Hermes Agent, Opclaw, TextLen, TVMate, AI, OCR, Android, macOS, software">
+  <meta name="description" content="HenWorks - 以極致的工藝打造卓越的數位產品與解決方案。DSH Android, HenWorks Agent, Opclaw, TextLen, vibe coding wand, TVMate and more.">
+  <meta name="keywords" content="HenWorks, DSH Android, DeepSeek Harness, HenWorks Agent, Opclaw, TextLen, TVMate, AI, OCR, Android, macOS, software">
   <link rel="canonical" href="https://henworks.com/">
   <!-- Open Graph -->
   <meta property="og:title" content="HenWorks — We Build What Matters.">
@@ -641,6 +641,38 @@
       transform: scale(1.3);
     }
 
+    .agent-screen {
+      background: linear-gradient(165deg, #143044, #070B12 72%);
+      gap: 0.65rem;
+      padding: 52px 28px 36px;
+    }
+    .agent-screen-icon {
+      width: 88px;
+      height: 88px;
+      border-radius: 22px;
+    }
+    .agent-screen-name {
+      font-size: 18px;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+    }
+    .agent-screen-points {
+      list-style: none;
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-top: 8px;
+    }
+    .agent-screen-points li {
+      font-size: 13px;
+      color: rgba(255,255,255,0.78);
+      border: 1px solid rgba(255,255,255,0.12);
+      border-radius: 10px;
+      padding: 8px 12px;
+      text-align: center;
+    }
+
     /* ── Services ── */
     .services-grid {
       display: grid;
@@ -1213,13 +1245,13 @@
             </a>
           </li>
           <li>
-            <a href="products/hermes-agent/">
+            <a href="products/henworks-agent/">
               <span class="dd-icon">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M8.625 12a.375.375 0 11-.75 0 .375.375 0 01.75 0zm4.125 0a.375.375 0 11-.75 0 .375.375 0 01.75 0zm4.125 0a.375.375 0 11-.75 0 .375.375 0 01.75 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"/></svg>
               </span>
               <span class="dd-text">
-                Hermes Agent
-                <small data-i18n="nav.hermes_desc">Android 上的 Hermes Agent</small>
+                HenWorks Agent
+                <small data-i18n="nav.hwagent_desc">Android 上的 AI 代理</small>
               </span>
             </a>
           </li>
@@ -1394,57 +1426,49 @@
       </div>
     </div>
 
-    <div class="product-showcase" id="hermes-agent">
+    <div class="product-showcase" id="henworks-agent">
       <div class="product-info fade-in-left">
         <div class="product-badge">
           <span class="dot"></span>
-          <span data-i18n="hermes.badge">Now Available</span>
+          <span data-i18n="hwagent.badge">Now Available</span>
         </div>
-        <h3 class="product-name">Hermes Agent</h3>
-        <p class="product-tagline" data-i18n="hermes.tagline">在手機上跑 Hermes。多模型對話、真正的 Linux 終端、Snapdragon 上的 openBMB 1B，還能跟電腦在區網配對。</p>
+        <h3 class="product-name">HenWorks Agent</h3>
+        <p class="product-tagline" data-i18n="hwagent.tagline">手機上的 AI 代理。多模型對話、真正的 Linux 終端、Snapdragon 上的裝置端問答，還能在自己的區網跟電腦配對。</p>
         <ul class="product-features">
           <li>
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5"/></svg>
-            <span data-i18n="hermes.f1">多模型自備金鑰 — OpenAI、Anthropic、Google、OpenRouter</span>
+            <span data-i18n="hwagent.f1">多模型自備金鑰 — OpenAI、Anthropic、Google、OpenRouter</span>
           </li>
           <li>
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5"/></svg>
-            <span data-i18n="hermes.f2">Snapdragon openBMB 1B — 裝置端短對話與問答</span>
+            <span data-i18n="hwagent.f2">Snapdragon openBMB 1B — 裝置端短對話與問答</span>
           </li>
           <li>
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5"/></svg>
-            <span data-i18n="hermes.f3">Linux 終端 + 程式執行 — 手機上跑 bash、Python、git</span>
+            <span data-i18n="hwagent.f3">Linux 終端 + 程式執行 — 手機上跑 bash、Python、git</span>
           </li>
           <li>
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5"/></svg>
-            <span data-i18n="hermes.f4">桌面 companion / HUD — 在自己的區網與電腦配對</span>
+            <span data-i18n="hwagent.f4">桌面配套 — 在自己的區網與電腦配對</span>
           </li>
         </ul>
-        <a href="products/hermes-agent/" class="product-cta">
-          <span data-i18n="hermes.cta">了解更多</span>
+        <a href="products/henworks-agent/" class="product-cta">
+          <span data-i18n="hwagent.cta">了解更多</span>
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3"/></svg>
         </a>
       </div>
       <div class="product-visual fade-in-right" data-parallax="0.05">
         <div class="phone-mockup">
-          <div class="phone-screen phone-carousel">
+          <div class="phone-screen agent-screen">
             <div class="phone-notch"></div>
-            <div class="carousel-slides">
-              <img class="carousel-slide active" src="images/hermes-agent-home.jpg" alt="Home">
-              <img class="carousel-slide" src="images/hermes-agent-settings.jpg" alt="Settings">
-              <img class="carousel-slide" src="images/hermes-agent-terminal.jpg" alt="Terminal">
-              <img class="carousel-slide" src="images/hermes-agent-hud.jpg" alt="HUD">
-            </div>
-            <div class="carousel-label">
-              <img src="images/hermes-agent-icon.png" alt="Hermes Agent" class="carousel-icon">
-              <span class="carousel-name">Home</span>
-            </div>
-            <div class="carousel-dots">
-              <span class="carousel-dot active"></span>
-              <span class="carousel-dot"></span>
-              <span class="carousel-dot"></span>
-              <span class="carousel-dot"></span>
-            </div>
+            <img class="agent-screen-icon" src="images/henworks-agent-icon.png" alt="HenWorks Agent">
+            <p class="agent-screen-name">HenWorks Agent</p>
+            <ul class="agent-screen-points">
+              <li>Multi-model chat</li>
+              <li>Linux terminal</li>
+              <li>On-device answers</li>
+              <li>Desktop companion</li>
+            </ul>
           </div>
         </div>
       </div>
@@ -1767,7 +1791,7 @@
       _label: "繁中",
       _htmlLang: "zh-Hant",
       "nav.products": "Products",
-      "nav.hermes_desc": "Android 上的 Hermes Agent",
+      "nav.hwagent_desc": "Android 上的 AI 代理",
       "nav.opclaw_desc": "OpenClaw 非官方 Android 版",
       "nav.textlen_desc": "macOS 智能 OCR 工具",
       "nav.vibe_desc": "macOS 藍牙語音聽寫",
@@ -1788,13 +1812,13 @@
       "opclaw.f3": "快速設置 — 一行命令，3-10 分鐘完成安裝",
       "opclaw.f4": "無需電腦 — 手機、平板、Android TV 皆可運行",
       "opclaw.cta": "了解更多",
-      "hermes.badge": "現已推出",
-      "hermes.tagline": "在手機上跑 Hermes。多模型對話、真正的 Linux 終端、Snapdragon 上的 openBMB 1B，還能跟電腦在區網配對。",
-      "hermes.f1": "多模型自備金鑰 — OpenAI、Anthropic、Google、OpenRouter",
-      "hermes.f2": "Snapdragon openBMB 1B — 裝置端短對話與問答",
-      "hermes.f3": "Linux 終端 + 程式執行 — 手機上跑 bash、Python、git",
-      "hermes.f4": "桌面 companion / HUD — 在自己的區網與電腦配對",
-      "hermes.cta": "了解更多",
+      "hwagent.badge": "現已推出",
+      "hwagent.tagline": "手機上的 AI 代理。多模型對話、真正的 Linux 終端、Snapdragon 上的裝置端問答，還能在自己的區網跟電腦配對。",
+      "hwagent.f1": "多模型自備金鑰 — OpenAI、Anthropic、Google、OpenRouter",
+      "hwagent.f2": "Snapdragon openBMB 1B — 裝置端短對話與問答",
+      "hwagent.f3": "Linux 終端 + 程式執行 — 手機上跑 bash、Python、git",
+      "hwagent.f4": "桌面配套 — 在自己的區網與電腦配對",
+      "hwagent.cta": "了解更多",
       "nav.dsh_desc": "Android 上的 DeepSeek Harness",
       "dsh.badge": "現已推出",
       "dsh.tagline": "口袋裡的 AI 程式代理。自己的 API 金鑰，檔案留在手機上。",
@@ -1854,7 +1878,7 @@
       _label: "EN",
       _htmlLang: "en",
       "nav.products": "Products",
-      "nav.hermes_desc": "Hermes Agent on Android",
+      "nav.hwagent_desc": "An AI agent on Android",
       "nav.opclaw_desc": "Unofficial Android Port of OpenClaw",
       "nav.textlen_desc": "AI-Powered OCR for macOS",
       "nav.vibe_desc": "On-device voice dictation for Mac",
@@ -1875,13 +1899,13 @@
       "opclaw.f3": "Quick Setup — One command, 3-10 minutes to install",
       "opclaw.f4": "No PC Needed — Runs on phones, tablets & Android TV",
       "opclaw.cta": "Learn More",
-      "hermes.badge": "Now Available",
-      "hermes.tagline": "Hermes running on your phone. Multi-model chat, a real Linux terminal, openBMB 1B on Snapdragon, and a desktop companion on your own network.",
-      "hermes.f1": "Multi-model BYO key — OpenAI, Anthropic, Google, OpenRouter",
-      "hermes.f2": "Snapdragon openBMB 1B — on-device for short chats and Q&A",
-      "hermes.f3": "Linux terminal + code execution — bash, Python, git on the phone",
-      "hermes.f4": "Desktop companion / HUD — pair with your PC on your own network",
-      "hermes.cta": "Learn More",
+      "hwagent.badge": "Now Available",
+      "hwagent.tagline": "An AI agent on your phone. Multi-model chat, a real Linux terminal, on-device answers on Snapdragon, and a desktop companion on your own network.",
+      "hwagent.f1": "Multi-model BYO key — OpenAI, Anthropic, Google, OpenRouter",
+      "hwagent.f2": "Snapdragon openBMB 1B — on-device for short chats and Q&A",
+      "hwagent.f3": "Linux terminal + code execution — bash, Python, git on the phone",
+      "hwagent.f4": "Desktop companion — pair with your PC on your own network",
+      "hwagent.cta": "Learn More",
       "nav.dsh_desc": "DeepSeek Harness on Android",
       "dsh.badge": "Now Available",
       "dsh.tagline": "A full AI coding agent in your pocket. Your API key. Files stay on the phone.",
@@ -1941,7 +1965,7 @@
       _label: "日本語",
       _htmlLang: "ja",
       "nav.products": "Products",
-      "nav.hermes_desc": "Android版 Hermes Agent",
+      "nav.hwagent_desc": "Android の AI エージェント",
       "nav.opclaw_desc": "OpenClaw非公式Android版",
       "nav.textlen_desc": "macOS向けAI搭載OCRツール",
       "nav.vibe_desc": "macOSのオンデバイス音声入力",
@@ -1962,13 +1986,13 @@
       "opclaw.f3": "クイックセットアップ — ワンコマンド、3-10分でインストール",
       "opclaw.f4": "PC不要 — スマホ、タブレット、Android TVで動作",
       "opclaw.cta": "詳細を見る",
-      "hermes.badge": "リリース中",
-      "hermes.tagline": "スマホで Hermes を実行。マルチモデルチャット、本格的な Linux ターミナル、Snapdragon 上の openBMB 1B、自前ネットワークでのデスクトップ連携。",
-      "hermes.f1": "マルチモデル、自分のキー — OpenAI、Anthropic、Google、OpenRouter",
-      "hermes.f2": "Snapdragon openBMB 1B — 短いチャットや Q&A 向けのオンデバイス",
-      "hermes.f3": "Linux ターミナル + コード実行 — スマホで bash、Python、git",
-      "hermes.f4": "デスクトップ companion / HUD — 自前ネットワークで PC とペアリング",
-      "hermes.cta": "詳細を見る",
+      "hwagent.badge": "リリース中",
+      "hwagent.tagline": "スマホの AI エージェント。マルチモデルチャット、本格的な Linux ターミナル、Snapdragon 上のオンデバイス応答、自前ネットワークでのデスクトップ連携。",
+      "hwagent.f1": "マルチモデル、自分のキー — OpenAI、Anthropic、Google、OpenRouter",
+      "hwagent.f2": "Snapdragon openBMB 1B — 短いチャットや Q&A 向けのオンデバイス",
+      "hwagent.f3": "Linux ターミナル + コード実行 — スマホで bash、Python、git",
+      "hwagent.f4": "デスクトップ連携 — 自前ネットワークで PC とペアリング",
+      "hwagent.cta": "詳細を見る",
       "nav.dsh_desc": "Android 上の DeepSeek Harness",
       "dsh.badge": "リリース中",
       "dsh.tagline": "ポケットの中の AI コーディングエージェント。自分の API キー。ファイルはスマホに残る。",
@@ -2028,7 +2052,7 @@
       _label: "한국어",
       _htmlLang: "ko",
       "nav.products": "Products",
-      "nav.hermes_desc": "Android용 Hermes Agent",
+      "nav.hwagent_desc": "Android용 AI 에이전트",
       "nav.opclaw_desc": "OpenClaw 비공식 Android 버전",
       "nav.textlen_desc": "macOS용 AI 기반 OCR 도구",
       "nav.vibe_desc": "macOS 기기 내 음성 받아쓰기",
@@ -2049,13 +2073,13 @@
       "opclaw.f3": "빠른 설정 — 한 줄 명령, 3-10분 설치 완료",
       "opclaw.f4": "PC 불필요 — 스마트폰, 태블릿, Android TV에서 실행",
       "opclaw.cta": "자세히 알아보기",
-      "hermes.badge": "출시됨",
-      "hermes.tagline": "폰에서 Hermes를 실행합니다. 멀티 모델 채팅, 실제 Linux 터미널, Snapdragon의 openBMB 1B, 자체 네트워크 데스크톱 연동.",
-      "hermes.f1": "멀티 모델 BYO 키 — OpenAI, Anthropic, Google, OpenRouter",
-      "hermes.f2": "Snapdragon openBMB 1B — 짧은 채팅과 Q&A용 온디바이스",
-      "hermes.f3": "Linux 터미널 + 코드 실행 — 폰에서 bash, Python, git",
-      "hermes.f4": "데스크톱 companion / HUD — 자체 네트워크에서 PC와 페어링",
-      "hermes.cta": "자세히 알아보기",
+      "hwagent.badge": "출시됨",
+      "hwagent.tagline": "휴대폰의 AI 에이전트. 멀티 모델 채팅, 실제 Linux 터미널, Snapdragon의 온디바이스 응답, 자체 네트워크 데스크톱 연동.",
+      "hwagent.f1": "멀티 모델 BYO 키 — OpenAI, Anthropic, Google, OpenRouter",
+      "hwagent.f2": "Snapdragon openBMB 1B — 짧은 채팅과 Q&A용 온디바이스",
+      "hwagent.f3": "Linux 터미널 + 코드 실행 — 폰에서 bash, Python, git",
+      "hwagent.f4": "데스크톱 연동 — 자체 네트워크에서 PC와 페어링",
+      "hwagent.cta": "자세히 알아보기",
       "nav.dsh_desc": "Android용 DeepSeek Harness",
       "dsh.badge": "출시됨",
       "dsh.tagline": "주머니 속의 AI 코딩 에이전트. 자신의 API 키. 파일은 휴대폰에 남습니다.",
@@ -2115,7 +2139,7 @@
       _label: "ไทย",
       _htmlLang: "th",
       "nav.products": "Products",
-      "nav.hermes_desc": "Hermes Agent บน Android",
+      "nav.hwagent_desc": "เอเจนต์ AI บน Android",
       "nav.opclaw_desc": "OpenClaw เวอร์ชัน Android อย่างไม่เป็นทางการ",
       "nav.textlen_desc": "เครื่องมือ OCR AI สำหรับ macOS",
       "nav.vibe_desc": "พิมพ์ด้วยเสียงบน Mac ในเครื่อง",
@@ -2136,13 +2160,13 @@
       "opclaw.f3": "ตั้งค่าเร็ว — คำสั่งเดียว ติดตั้ง 3-10 นาที",
       "opclaw.f4": "ไม่ต้องใช้ PC — ใช้ได้บนมือถือ แท็บเล็ต และ Android TV",
       "opclaw.cta": "เรียนรู้เพิ่มเติม",
-      "hermes.badge": "พร้อมใช้งาน",
-      "hermes.tagline": "รัน Hermes บนมือถือ แชทหลายโมเดล เทอร์มินัล Linux จริง openBMB 1B บน Snapdragon และคู่เดสก์ท็อปในเครือข่ายของคุณเอง",
-      "hermes.f1": "หลายโมเดล ใช้คีย์ของคุณเอง — OpenAI, Anthropic, Google, OpenRouter",
-      "hermes.f2": "Snapdragon openBMB 1B — บนเครื่องสำหรับแชทสั้นและถามตอบ",
-      "hermes.f3": "เทอร์มินัล Linux + รันโค้ด — bash, Python, git บนมือถือ",
-      "hermes.f4": "Desktop companion / HUD — จับคู่กับ PC ในเครือข่ายของคุณเอง",
-      "hermes.cta": "เรียนรู้เพิ่มเติม",
+      "hwagent.badge": "พร้อมใช้งาน",
+      "hwagent.tagline": "เอเจนต์ AI บนมือถือ แชทหลายโมเดล เทอร์มินัล Linux จริง คำตอบบนเครื่องด้วย Snapdragon และคู่เดสก์ท็อปในเครือข่ายของคุณเอง",
+      "hwagent.f1": "หลายโมเดล ใช้คีย์ของคุณเอง — OpenAI, Anthropic, Google, OpenRouter",
+      "hwagent.f2": "Snapdragon openBMB 1B — บนเครื่องสำหรับแชทสั้นและถามตอบ",
+      "hwagent.f3": "เทอร์มินัล Linux + รันโค้ด — bash, Python, git บนมือถือ",
+      "hwagent.f4": "คู่เดสก์ท็อป — จับคู่กับ PC ในเครือข่ายของคุณเอง",
+      "hwagent.cta": "เรียนรู้เพิ่มเติม",
       "nav.dsh_desc": "DeepSeek Harness บน Android",
       "dsh.badge": "พร้อมใช้งาน",
       "dsh.tagline": "เอเจนต์เขียนโค้ด AI ในกระเป๋า คีย์ API ของคุณ ไฟล์อยู่บนโทรศัพท์",
